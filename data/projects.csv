@@ -1,0 +1,25 @@
+project_id,name,type,manager,start,duration_months,bac
+FP001,HVAC upgrade 01,HVAC upgrade,PM 2,2026-05,8,2530000.0
+FP002,Office fit-out 02,Office fit-out,PM 3,2026-05,17,1820000.0
+FP003,Warehouse extension 03,Warehouse extension,PM 4,2025-12,20,4280000.0
+FP004,Fire safety 04,Fire safety,PM 5,2026-02,15,2080000.0
+FP005,Energy retrofit 05,Energy retrofit,PM 6,2026-07,17,6380000.0
+FP006,Staff housing 06,Staff housing,PM 1,2026-02,11,1550000.0
+FP007,HVAC upgrade 07,HVAC upgrade,PM 2,2026-05,13,1620000.0
+FP008,Office fit-out 08,Office fit-out,PM 3,2026-06,16,11910000.0
+FP009,Warehouse extension 09,Warehouse extension,PM 4,2026-06,8,1060000.0
+FP010,Fire safety 10,Fire safety,PM 5,2025-08,19,1580000.0
+FP011,Energy retrofit 11,Energy retrofit,PM 6,2026-03,9,2380000.0
+FP012,Staff housing 12,Staff housing,PM 1,2026-03,11,3450000.0
+FP013,HVAC upgrade 13,HVAC upgrade,PM 2,2026-04,8,3180000.0
+FP014,Office fit-out 14,Office fit-out,PM 3,2026-05,14,870000.0
+FP015,Warehouse extension 15,Warehouse extension,PM 4,2025-10,16,3740000.0
+FP016,Fire safety 16,Fire safety,PM 5,2025-08,20,2000000.0
+FP017,Energy retrofit 17,Energy retrofit,PM 6,2026-05,13,3200000.0
+FP018,Staff housing 18,Staff housing,PM 1,2026-01,16,960000.0
+FP019,HVAC upgrade 19,HVAC upgrade,PM 2,2026-07,9,1120000.0
+FP020,Office fit-out 20,Office fit-out,PM 3,2025-12,12,3230000.0
+FP021,Warehouse extension 21,Warehouse extension,PM 4,2026-02,17,2930000.0
+FP022,Fire safety 22,Fire safety,PM 5,2026-04,9,7280000.0
+FP023,Energy retrofit 23,Energy retrofit,PM 6,2026-03,18,960000.0
+FP024,Staff housing 24,Staff housing,PM 1,2026-01,11,2580000.0
